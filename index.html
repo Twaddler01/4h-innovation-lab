@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1">
+
+    <title>4-H CodeMirror Workshop</title>
+</head>
+<body>
+
+    <header>
+        <h1>4-H Code Playground</h1>
+        <p>Experiment with HTML, CSS and JavaScript</p>
+    </header>
+
+    <main>
+        <section class="editors">
+
+            <div class="editor-panel">
+                <h2>HTML</h2>
+                <div id="htmlEditor"></div>
+            </div>
+
+            <div class="editor-panel">
+                <h2>CSS</h2>
+                <div id="cssEditor"></div>
+            </div>
+
+            <div class="editor-panel">
+                <h2>JavaScript</h2>
+                <div id="jsEditor"></div>
+            </div>
+
+        </section>
+
+        <section class="preview-section">
+            <div class="preview-header">
+                <h2>Live Preview</h2>
+                <button id="runButton">Run Project</button>
+            </div>
+
+            <iframe
+                id="preview"
+                sandbox="allow-scripts"
+                title="Student project preview">
+            </iframe>
+        </section>
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+
+</body>
+</html>
